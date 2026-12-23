@@ -1,0 +1,7 @@
+[
+  {"tipo": "skill", "nombre": "diseno-web", "ruta": "skills/diseno-web/SKILL.md", "bytes": 8000, "cabecera": "# Diseño web\nEspaciado, contraste, móvil primero y comprobación visual."},
+  {"tipo": "skill", "nombre": "video", "ruta": "skills/video/SKILL.md", "bytes": 9000, "cabecera": "# Vídeo\nGuion, encuadre, cámara, luz y montaje de Shorts."},
+  {"tipo": "skill", "nombre": "publicar-redes", "ruta": "skills/publicar-redes/SKILL.md", "bytes": 6000, "cabecera": "# Publicar en redes\nTexto exacto aprobado, verificación de enlace y primera letra."},
+  {"tipo": "skill", "nombre": "probar-modelos", "ruta": "skills/probar-modelos/SKILL.md", "bytes": 10000, "cabecera": "# Probar modelos\nRúbrica, misma batería, coste real y veredicto pendiente de aprobación."},
+  {"tipo": "dossier", "nombre": "video", "ruta": "dossiers/video.md", "bytes": 12000, "cabecera": "# Dossier de vídeo\nHerramientas y métodos verificados de vídeo."}
+]
